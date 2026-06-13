@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Data / model artifacts downloaded at runtime
+*.zip
+*.txt
+!requirements.txt
+hun_eng_*/
+attention_weights/
+*_plot.png

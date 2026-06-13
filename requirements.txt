@@ -1,0 +1,13 @@
+# Core
+tensorflow>=2.10
+numpy
+pandas
+
+# Model visualisation (plot_model); also needs the Graphviz system binary
+pydot
+
+# Notebook runtime
+jupyter
+
+# Note: the notebook also uses google.colab helpers when run in Colab.
+# Those imports/calls are Colab-only and have no pip package for local use.
